@@ -13,6 +13,7 @@
 ## Run
 Set DB_PASSWORD environment variable before running.
 
-PowerShell:
-    $env:DB_PASSWORD="your_password"
-    ./mvnw spring-boot:run
+powershell
+$env:DB_PASSWORD="your_password"
+./mvnw spring-boot:run
+
